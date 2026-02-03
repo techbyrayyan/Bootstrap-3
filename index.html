@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/ea49b7d84d.js" crossorigin="anonymous"></script>
+    <title>bootstrap 3</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+
+    <!-- ========================================navbar==================================== -->
+    <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container-fluid">
+            <!-- Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="Logo" width="30" height="30"
+                    class="d-inline-block align-text-top">
+                <span class="ms-2 fw-bold">Evelynn</span>
+            </a>
+
+            <!-- Toggle button for mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link fw-bold" href="demos.html">Demos</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#">Works</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#">Services</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#">Pricings</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- My Account -->
+            <div class="d-flex align-items-center">
+                <span class="me-2"><i class="bi bi-person"></i></span>
+                <a class="fw-bold text-dark text-decoration-none" href="#">My Account</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===========================================Demos======================================== -->
+
+    <div class="container-fluid py-5" style="background-color: #3F51B5;">
+        <div class="row align-items-center" data-aos="fade-up">
+            <!-- Left Side - Text Content -->
+            <div class="col-md-6" style="color: aliceblue;">
+                <h1 class="fw-bold">Your complete <br> Angular App Development kit</h1>
+                <p>Egret implements the official Angular Material Design components and built with Angular CLI.<br>No
+                    Bootstrap!, No jQuery! and Only TypeScript!</p>
+                <ul class="list-unstyled">
+                    <li>✔️ 100+ Custom Pipes, Directives And Components</li>
+                    <li>✔️ 4 color Themes and multi language support</li>
+                    <li>✔️ Super Flexible And Customizable</li>
+                </ul>
+                <button class="btn btn-primary text-white me-2 border border-white"
+                    onmouseover="this.classList.replace('btn-primary', 'btn-light'); this.classList.replace('text-white', 'text-primary');"
+                    onmouseout="this.classList.replace('btn-light', 'btn-primary'); this.classList.replace('text-primary', 'text-white');">
+                    BUY EGRET
+                </button>
+                <button class="btn btn-light text-primary border border-primary"
+                    onmouseover="this.classList.replace('btn-light', 'btn-primary'); this.classList.replace('text-primary', 'text-white');"
+                    onmouseout="this.classList.replace('btn-primary', 'btn-light'); this.classList.replace('text-white', 'text-primary');">
+                    ANGULAR LANDING
+                </button>
+            </div>
+
+            <!-- Right Side - Image with Round Price Tag -->
+            <div class="col-md-6 position-relative d-flex justify-content-center">
+                <div class="position-relative">
+                    <img src="img/egret-screen.png" width="400px" height="400px" class="img-fluid rounded shadow-lg"
+                        alt="Dashboard" onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                        onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                    <div class="position-absolute top-0 start-0 bg-white text-dark rounded-circle d-flex flex-column align-items-center justify-content-center shadow-lg"
+                        style="width: 100px; height: 100px; transform: translate(-50%, -50%);">
+                        <span class="fw-bold fs-5">$24</span>
+                        <small class="text-center">Buy From<br>ThemeForest</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ===============================Work================================= -->
+    <div class="container py-5">
+        <div class="text-center mb-4" data-aos="fade-down">
+            <h2 class="fw-bold" style="margin-right: 950px;">Our Works</h2>
+            <p class="text-muted" style="margin-right: 700px;">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                <br> unde inventore molestias ab adipisci eius nisi placeat at.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/sq-12.jpg" class="card-img-top" alt="Project One"
+                        onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+                        onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                    <div class="card-body">
+                        <h5 class="card-title">Project One</h5>
+                        <p class="card-text">Adipisci quas repellat sed. Quasi quaerat aut nam possimus vitae
+                            dignissimos, sapiente est atque tenetur.</p>
+                    </div>
+                    <div class="card-footer d-flex justify-content-start gap-2">
+                        <a href="#" class="text-muted"><i class="bi bi-link-45deg"></i></a>
+                        <a href="#" class="text-muted"><i class="bi bi-share"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/sq-9.jpg" class="card-img-top" alt="Project Two"
+                        onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+                        onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                    <div class="card-body">
+                        <h5 class="card-title">Project Two</h5>
+                        <p class="card-text">Adipisci quas repellat sed. Quasi quaerat aut nam possimus vitae
+                            dignissimos, sapiente est atque tenetur.</p>
+                    </div>
+                    <div class="card-footer d-flex justify-content-start gap-2">
+                        <a href="#" class="text-muted"><i class="bi bi-link-45deg"></i></a>
+                        <a href="#" class="text-muted"><i class="bi bi-share"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/sq-10.jpg" class="card-img-top" alt="Project Three"
+                        onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+                        onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                    <div class="card-body">
+                        <h5 class="card-title">Project Three</h5>
+                        <p class="card-text">Adipisci quas repellat sed. Quasi quaerat aut nam possimus vitae
+                            dignissimos, sapiente est atque tenetur.</p>
+                    </div>
+                    <div class="card-footer d-flex justify-content-start gap-2">
+                        <a href="#" class="text-muted"><i class="bi bi-link-45deg"></i></a>
+                        <a href="#" class="text-muted"><i class="bi bi-share"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <button class="btn btn-warning px-4 py-2">LOAD MORE</button>
+        </div>
+    </div>
+
+
+
+    <!--  ===========================================Services==================================  -->
+
+    <div class="container py-5" style="background-color: #F9F9F9;">
+        <div class="text-start mb-4">
+            <h2 class="fw-bold">Our Services</h2>
+            <p class="text-muted">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat unde inventore
+                <br>molestias ab adipisci eius nisi placeat at.
+            </p>
+        </div>
+
+        <div class="row g-4" data-aos="fade-right">
+            <div class="col-md-3">
+                <div class="card p-4 text-center shadow-sm border-0 h-100">
+                    <div class="fs-1 text-dark transition">
+                        <i class="fa-solid fa-server"
+                            onmouseover="this.classList.remove('text-dark'); this.classList.add('text-primary');"
+                            onmouseout="this.classList.remove('text-primary'); this.classList.add('text-dark');"></i>
+
+                    </div>
+                    <h5 class="mt-3">Business Application</h5>
+                    <p class="text-muted">Lorem ipsum dolor sit amet consectetuer adipiscing elit. Doloribus numquam
+                        quis.</p>
+                    <p class="fw-bold mt-auto">READ MORE</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card p-4 text-center shadow-sm border-0 h-100">
+                    <div class="fs-1 text-dark transition">
+                        <i class="fa-solid fa-screwdriver-wrench"
+                            onmouseover="this.classList.remove('text-dark'); this.classList.add('text-primary');"
+                            onmouseout="this.classList.remove('text-primary'); this.classList.add('text-dark');"></i>
+                    </div>
+                    <h5 class="mt-3">Custom System Integration</h5>
+                    <p class="text-muted">Lorem ipsum dolor sit amet consectetuer adipiscing elit. Doloribus numquam
+                        quis.</p>
+                    <p class="fw-bold mt-auto">READ MORE</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card p-4 text-center shadow-sm border-0 h-100">
+                    <div class="fs-1 text-dark transition">
+                        <i class="fa-solid fa-gear"
+                            onmouseover="this.classList.remove('text-dark'); this.classList.add('text-primary');"
+                            onmouseout="this.classList.remove('text-primary'); this.classList.add('text-dark');"></i>
+
+                    </div>
+                    <h5 class="mt-3">Database Administration</h5>
+                    <p class="text-muted">Lorem ipsum dolor sit amet consectetuer adipiscing elit. Doloribus numquam
+                        quis.</p>
+                    <p class="fw-bold mt-auto">READ MORE</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card p-4 text-center shadow-sm border-0 h-100">
+                    <div class="fs-1 text-dark transition">
+                        <i class="fa-solid fa-mobile-screen"
+                            onmouseover="this.classList.remove('text-dark'); this.classList.add('text-primary');"
+                            onmouseout="this.classList.remove('text-primary'); this.classList.add('text-dark');"></i>
+                    </div>
+                    <h5 class="mt-3">Custom Mobile Application</h5>
+                    <p class="text-muted">Lorem ipsum dolor sit amet consectetuer adipiscing elit. Doloribus numquam
+                        quis.</p>
+                    <p class="fw-bold mt-auto">READ MORE</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================Testimonial=========================================== -->
+    <div class="container my-5">
+        <h2 class="text-center fw-bold">What our customers say</h2>
+        <p class="text-center text-muted">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est, voluptatum?</p>
+
+        <div class="row" data-aos="fade-left">
+            <div class="col-md-4">
+                <div class="card p-3 border-0 shadow-sm">
+                    <img src="img/mock-logo-1.png" class="mx-auto d-block" alt="Logo"
+                        onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                        onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                    <p class="mt-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut, reiciendis! Molestiae
+                        numquam ab ullam, rem ratione vitae quod? Deleniti, explicabo!</p>
+                    <div class="d-flex align-items-center">
+                        <img src="img/face-1.jpg" height="50px" width="50px" class="rounded-circle me-2" alt="User"
+                            onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+                            onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                        <div>
+                            <h6 class="mb-0">John Doe</h6>
+                            <small class="text-muted">Product Manager</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3 border-0 shadow-sm">
+                    <img src="img/mock-logo-2.png" class="mx-auto d-block" alt="Logo"
+                        onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                        onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                    <p class="mt-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Praesentium similique
+                        repellat harum nemo aliquid officiis, repellendus amet quasi quod tempore.</p>
+                    <div class="d-flex align-items-center">
+                        <img src="img/face-2.jpg" height="50px" width="50px" class="rounded-circle me-2" alt="User"
+                            onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+                            onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                        <div>
+                            <h6 class="mb-0">Adam Smith</h6>
+                            <small class="text-muted">CEO</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3 border-0 shadow-sm">
+                    <img src="img/mock-logo-3.png" class="mx-auto d-block" alt="Logo"
+                        onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                        onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                    <p class="mt-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur facilis odio
+                        debitis numquam maiores eligendi vitae est recusandae dolores! Consectetur!</p>
+                    <div class="d-flex align-items-center">
+                        <img src="img/face-3.jpg" height="50px" width="50px" class="rounded-circle me-2" alt="User"
+                            onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+                            onmouseout="this.style.transform='scale(1)';" alt="Ren">
+                        <div>
+                            <h6 class="mb-0">Jane White</h6>
+                            <small class="text-muted">Software Engineer</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================Pricing======================================= -->
+    <div class="container-fluid text-white py-5" style="background-color: #3F51B5;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8" style="font-size:15px;">
+                    <h2 class="fw-bold">Egret Is A Complete UI Framework For Angular</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure nam, illum et quis officiis beatae.
+                    </p>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <a href="#" class="btn btn-warning fw-bold px-4 py-2">BUY EGRET NOW</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================Contact==================================== -->
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <h3 class="fw-bold">Send Us An Email</h3>
+                <p class="text-muted">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam, error.</p>
+                <form>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Your Name">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control" placeholder="Your Email">
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Subject">
+                    </div>
+                    <div class="mb-3">
+                        <textarea class="form-control" rows="10" placeholder="Message"></textarea>
+                    </div>
+                    <div class="text-end">
+                        <button type="submit" class="btn btn-light border rounded-circle p-3">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ====================================================================map========================================================= -->
+    <section class="map">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3400.0627979681694!2d74.27969397442654!3d31.549891145685077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190597a76b0395%3A0x4b600c2b13645801!2sWe%20Tech%20HOUSE!5e0!3m2!1sen!2s!4v1740981138112!5m2!1sen!2s"
+            width="100%" height="600px" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+    <!-- ===================================footer===================================== -->
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row">
+                <!-- About Us -->
+                <div class="col-md-4">
+                    <h5 class="fw-bold">About Us</h5>
+                    <div class="border-bottom border-warning w-25 mb-3"></div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis perferendis rem, aut aliquam
+                        neque nam?</p>
+                    <button class="btn btn-warning text-dark">Contact Us</button>
+                </div>
+                <!-- Contact -->
+                <div class="col-md-4">
+                    <h5 class="fw-bold">Contact</h5>
+                    <div class="border-bottom border-warning w-25 mb-3"></div>
+                    <p><i class="fas fa-envelope"></i> <strong>Email</strong><br>support[at]ui-lib.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>Address</strong><br>340, Subidbazar, Sylhet</p>
+                </div>
+                <!-- Disclaimer -->
+                <div class="col-md-4">
+                    <h5 class="fw-bold">Disclaimer</h5>
+                    <div class="border-bottom border-warning w-25 mb-3"></div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis perferendis rem, aut aliquam
+                        neque nam?</p>
+                    <div class="mt-3">
+                        <i class="fab fa-linkedin fa-2x me-2"></i>
+                        <i class="fab fa-twitter fa-2x me-2"></i>
+                        <i class="fab fa-facebook fa-2x"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body><script>
+  AOS.init();
+</script>
+
+</html>
